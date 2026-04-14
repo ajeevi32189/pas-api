@@ -1,0 +1,6 @@
+@Ajeevi.IoT.Smart_Pole_HostAddress = http://localhost:5192
+
+GET {{Ajeevi.IoT.Smart_Pole_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
